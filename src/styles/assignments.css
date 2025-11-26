@@ -1,0 +1,57 @@
+/* Basic styles for the assignments components */
+:root{
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+
+.assignments-card{
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.assignments-title{
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.assignments-row{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.assignments-input{
+  border: 1px solid #d1d5db;
+  padding: 8px 10px;
+  border-radius: 6px;
+  flex: 1 1 auto;
+}
+
+.assignments-btn{
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.assignments-result{
+  margin-top: 12px;
+}
+
+.assignments-list{display:flex;flex-direction:column;gap:8px}
+.assignments-item{padding:10px;border:1px solid #e5e7eb;border-radius:6px;text-decoration:none;color:inherit}
+
+.assignments-grid{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+@media(min-width:720px){.assignments-grid{grid-template-columns:repeat(2,1fr)}}
+.assignments-article{border:1px solid #e6e8eb;padding:10px;border-radius:6px}
+.assignments-image{width:100%;height:160px;object-fit:cover;border-radius:4px}
+.assignments-article-title{font-weight:700;margin-top:8px}
+.assignments-article-summary{font-size:0.95rem;color:var(--muted);margin-top:6px}
+.assignments-link{color:var(--accent);display:inline-block;margin-top:8px}
+.assignments-meta{font-size:0.8rem;color:var(--muted);margin-top:6px}
