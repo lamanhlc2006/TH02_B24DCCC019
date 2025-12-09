@@ -1,15 +1,8 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import type { Student } from "../types";
 import "../styles/assignments.css";
-
-interface Student {
-  id: number;
-  name: string;
-  email: string;
-  phone: string;
-  website: string;
-}
 
 export default function StudentDetail() {
   const { id } = useParams();

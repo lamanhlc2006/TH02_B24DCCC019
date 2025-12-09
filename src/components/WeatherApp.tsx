@@ -1,5 +1,6 @@
 import axios from "axios";
 import { useState } from "react";
+import type { WeatherResponse } from "../types";
 import "../styles/assignments.css";
 
 export default function WeatherApp() {
@@ -10,7 +11,7 @@ export default function WeatherApp() {
   const getWeather = async () => {
     if (!city) return;
     try {
-      const res = await axios.get(`https://wttr.in/${city}?format=j1`);
+      const res = await axios.get<WeatherResponse>(`https://wttr.in/${city}?format=j1`);
       const data = res.data.current_condition[0];
 
       setTemp(data.temp_C);

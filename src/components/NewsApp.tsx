@@ -1,22 +1,14 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
+import type { Article, NewsResponse } from "../types";
 import "../styles/assignments.css";
-
-interface Article {
-  id: number;
-  title: string;
-  summary: string;
-  url: string;
-  image_url: string;
-  published_at: string;
-}
 
 export default function NewsApp() {
   const [news, setNews] = useState<Article[]>([]);
 
   useEffect(() => {
     axios
-      .get<{ results: Article[] }>("https://api.spaceflightnewsapi.net/v4/articles?limit=10")
+      .get<NewsResponse>("https://api.spaceflightnewsapi.net/v4/articles?limit=10")
       .then((res) => setNews(res.data.results))
       .catch((err: any) => console.error(err));
   }, []);
